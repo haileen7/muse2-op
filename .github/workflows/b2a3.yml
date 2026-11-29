@@ -1,5 +1,5 @@
-# muse-op af fleet — NOT Remote-Op managed; a Remote-Op Update would revert the no-password patches below
-name: ba1
+# muse2-op af fleet — NOT Remote-Op managed; a Remote-Op Update would revert the no-password patches below
+name: b2a3
 on:
   workflow_dispatch:
     inputs:
@@ -56,7 +56,7 @@ jobs:
     timeout-minutes: 340
     env:
       REPO_ORIGIN: https://github.com/haileen7/h-dashboard.git
-      WF_NAME: ba1
+      WF_NAME: b2a3
       OPENCODE_MODELS: ${{ vars.OPENCODE_DEFAULT_MODELS }}
       NINE_ROUTER_API_KEY: ${{ secrets.HERMES_CUSTOM_API_KEY }}
 
